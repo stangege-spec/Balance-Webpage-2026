@@ -4,7 +4,8 @@
   var L = window.BBG_LINKS || {};
 
   // 1. Links. data-link="key" takes its href from links.js.
-  //    Missing link: data-missing="hide" hides it, otherwise it becomes "Coming soon".
+  //    Missing link: data-missing="hide" hides it, data-missing="keep" keeps the
+//    href in the HTML, otherwise it becomes "Coming soon".
   var gumroad = false;
   document.querySelectorAll("[data-link]").forEach(function (a) {
     var url = L[a.getAttribute("data-link")];
@@ -15,6 +16,7 @@
       return;
     }
     if (a.getAttribute("data-missing") === "hide") { a.hidden = true; return; }
+    if (a.getAttribute("data-missing") === "keep") return; // the HTML href is the fallback
     a.removeAttribute("href");
     a.setAttribute("aria-disabled", "true");
     a.classList.add("soon");
