@@ -1,51 +1,93 @@
 {
  "photos": [
   {
-   "src": "img/victories/victory-20261205-430b936c.jpg",
+   "src": "img/victories/victory-20261205-9bfa16cb.jpg",
+   "w": 1280,
+   "h": 1600,
+   "added": "20261205"
+  },
+  {
+   "src": "img/victories/victory-20261205-fc473b52.jpg",
+   "w": 1200,
+   "h": 1600,
+   "added": "20261205"
+  },
+  {
+   "src": "img/victories/victory-20261205-3b493cc4.jpg",
    "w": 1600,
    "h": 1200,
    "added": "20261205"
   },
   {
-   "src": "img/victories/victory-20261205-7f31d57c.jpg",
+   "src": "img/victories/victory-20261205-7b38aa05.jpg",
    "w": 1200,
    "h": 1600,
    "added": "20261205"
   },
   {
-   "src": "img/victories/victory-20261205-8efa895e.jpg",
+   "src": "img/victories/victory-20261205-db7aca71.jpg",
+   "w": 1200,
+   "h": 1600,
+   "added": "20261205"
+  },
+  {
+   "src": "img/victories/victory-20261205-ec9168ca.jpg",
    "w": 1600,
    "h": 1200,
    "added": "20261205"
   },
   {
-   "src": "img/victories/victory-20261205-867f46aa.jpg",
+   "src": "img/victories/victory-20261205-d36d5b21.jpg",
    "w": 1200,
    "h": 1600,
    "added": "20261205"
   },
   {
-   "src": "img/victories/victory-20261205-443bff22.jpg",
+   "src": "img/victories/victory-20261205-3acf3351.jpg",
+   "w": 1600,
+   "h": 1067,
+   "added": "20261205"
+  },
+  {
+   "src": "img/victories/victory-20261205-9f335123.jpg",
    "w": 1200,
    "h": 1600,
    "added": "20261205"
   },
   {
-   "src": "img/victories/victory-20261205-8d4812c3.jpg",
-   "w": 1200,
-   "h": 1600,
-   "added": "20261205"
-  },
-  {
-   "src": "img/victories/victory-20261205-85e286df.jpg",
+   "src": "img/victories/victory-20261205-22dedde9.jpg",
    "w": 1600,
    "h": 1200,
    "added": "20261205"
   },
   {
-   "src": "img/victories/victory-20261205-349fe17d.jpg",
+   "src": "img/victories/victory-20261205-556d3939.jpg",
    "w": 1200,
    "h": 1600,
+   "added": "20261205"
+  },
+  {
+   "src": "img/victories/victory-20261205-a86ac140.jpg",
+   "w": 925,
+   "h": 1600,
+   "added": "20261205"
+  },
+  {
+   "src": "img/victories/victory-20261205-daf27e9f.jpg",
+   "w": 1200,
+   "h": 1600,
+   "added": "20261205"
+  },
+  {
+   "src": "img/victories/victory-20261205-ea4e2c76.jpg",
+   "w": 1200,
+   "h": 1600,
+   "added": "20261205"
+  },
+  {
+   "src": "img/victories/victory-20261205-07aa3c45.jpg",
+   "w": 1206,
+   "h": 1020,
    "added": "20261205"
   },
   {
@@ -55,7 +97,25 @@
    "added": "20261205"
   },
   {
-   "src": "img/victories/victory-20261205-79ddfbf4.jpg",
+   "src": "img/victories/victory-20261205-0dd1d6cc.jpg",
+   "w": 1080,
+   "h": 1350,
+   "added": "20261205"
+  },
+  {
+   "src": "img/victories/victory-20261205-349fe17d.jpg",
+   "w": 1200,
+   "h": 1600,
+   "added": "20261205"
+  },
+  {
+   "src": "img/victories/victory-20261205-430b936c.jpg",
+   "w": 1600,
+   "h": 1200,
+   "added": "20261205"
+  },
+  {
+   "src": "img/victories/victory-20261205-443bff22.jpg",
    "w": 1200,
    "h": 1600,
    "added": "20261205"
@@ -67,21 +127,15 @@
    "added": "20261205"
   },
   {
-   "src": "img/victories/victory-20261205-07aa3c45.jpg",
-   "w": 1206,
-   "h": 1020,
-   "added": "20261205"
-  },
-  {
-   "src": "img/victories/victory-20261205-d3e7b0b6.jpg",
-   "w": 1195,
+   "src": "img/victories/victory-20261205-79ddfbf4.jpg",
+   "w": 1200,
    "h": 1600,
    "added": "20261205"
   },
   {
-   "src": "img/victories/victory-20261205-c4208f39.jpg",
-   "w": 1206,
-   "h": 1528,
+   "src": "img/victories/victory-20261205-7f31d57c.jpg",
+   "w": 1200,
+   "h": 1600,
    "added": "20261205"
   },
   {
@@ -91,9 +145,39 @@
    "added": "20261205"
   },
   {
-   "src": "img/victories/victory-20261205-0dd1d6cc.jpg",
-   "w": 1080,
-   "h": 1350,
+   "src": "img/victories/victory-20261205-85e286df.jpg",
+   "w": 1600,
+   "h": 1200,
+   "added": "20261205"
+  },
+  {
+   "src": "img/victories/victory-20261205-867f46aa.jpg",
+   "w": 1200,
+   "h": 1600,
+   "added": "20261205"
+  },
+  {
+   "src": "img/victories/victory-20261205-8d4812c3.jpg",
+   "w": 1200,
+   "h": 1600,
+   "added": "20261205"
+  },
+  {
+   "src": "img/victories/victory-20261205-8efa895e.jpg",
+   "w": 1600,
+   "h": 1200,
+   "added": "20261205"
+  },
+  {
+   "src": "img/victories/victory-20261205-c4208f39.jpg",
+   "w": 1206,
+   "h": 1528,
+   "added": "20261205"
+  },
+  {
+   "src": "img/victories/victory-20261205-d3e7b0b6.jpg",
+   "w": 1195,
+   "h": 1600,
    "added": "20261205"
   }
  ]
