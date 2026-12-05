@@ -1,6 +1,6 @@
 // Victory Wall: fills every [data-wall] element with approved photos from
 // data/victories.json (newest first). data-limit caps how many show.
-// The "wall" style mixes tile sizes like the wall in the gym; "strip" is an
+// The "wall" style shows each photo at its own shape, like prints on the gym wall; "strip" is an
 // even grid for the home page. With no photos yet, sample tiles hold the spot.
 (function () {
   var walls = document.querySelectorAll("[data-wall]");
@@ -33,14 +33,6 @@
     var b = document.createElement("button");
     b.type = "button";
     b.className = "vt";
-    if (style === "wall") {
-      var r = p.w / p.h;
-      // Wide photos take two columns, tall ones two rows, and every few
-      // a big square, so the wall reads like prints pinned side by side.
-      if (i % 7 === 0 && r > 0.75 && r < 1.4) b.className += " big";
-      else if (r >= 1.4) b.className += " wide";
-      else if (r <= 0.75) b.className += " tall";
-    }
     var img = document.createElement("img");
     img.src = "/" + p.src;
     img.alt = "A Balance member's victory";
@@ -59,8 +51,7 @@
   function sample(s, i, style) {
     var d = document.createElement("div");
     d.className = "vt sample";
-    if (style === "wall" && (i === 0 || i === 7)) d.className += " big";
-    if (style === "wall" && (i === 3 || i === 10)) d.className += " wide";
+    if (style === "wall" && i % 3 === 1) d.className += " wide";
     d.style.background = s.c;
     if (s.img) {
       var img = document.createElement("img");
