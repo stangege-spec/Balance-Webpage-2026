@@ -28,6 +28,10 @@ window.BBG_LINKS = {
   tiktok: "",
   linkedin: "",
 
+  // Victory Wall "Share your victory" form (Tally or Google Forms link).
+  // Until it is set, the button opens an email to Garrett instead.
+  victoryForm: "",
+
   // Google Business profile (a Maps share link works). The live reviews come
   // from data/reviews.json, which the "Update blog and reviews" action refreshes.
   google: ""

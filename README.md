@@ -11,6 +11,16 @@ The homepage for **balancebygarrett.coach**, hosted on GitHub Pages from `main` 
    - the eight **Grow workshops** (4 weeks each) and the complete set on Gumroad.
 3. **Google reviews**, **blog posts** from livebalancefit.com, **social links**, Garrett's bio and the free consultation call to action.
 
+## Victory Wall
+
+`victories/` is the online version of the photo wall in the gym, and the home page shows the 12 newest photos. Photos only: no names or captions.
+
+**Adding an approved photo:** on GitHub, open the `img/victories` folder, click **Add file → Upload files**, drop in the photos (iPhone photos are fine) and click **Commit changes**. The **Build Victory Wall** action then turns each photo upright, shrinks it, strips hidden data such as the GPS location, renames it so no name shows in the file name, and adds it to `data/victories.json`. The site updates a minute or two later.
+
+**Taking a photo down:** delete its file from `img/victories`. The action removes it from the wall.
+
+**The submit form:** paste its link into `victoryForm` in `js/links.js`. Until then, "Send your photo" opens an email to Garrett. The form needs a photo upload and a required consent checkbox; see `VICTORY-WALL-FORM.md`.
+
 ## Changing a link
 
 Every outside link (Amazon, App Store, Google Play, each Gumroad product, socials, Google profile) is in **`js/links.js`**. Paste the new URL between the quotes and commit. A buy button with an empty link reads "Coming soon"; a social button with an empty link is hidden.

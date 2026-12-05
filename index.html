@@ -13,6 +13,7 @@
 <meta name="theme-color" content="#1b3a5c">
 <link rel="icon" href="img/tank-wave.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="css/wall.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&display=swap">
 <style>
 /* Balance by Garrett homepage. Bold navy and gold, one color per offer, and each product in its own band so the app, the workbook and the Grow workshops never blur together. Mobile first. */
@@ -298,11 +299,11 @@ footer a:hover{color:var(--navy)}
 <header class="top">
   <div class="wrap nav">
     <a class="logo" href="#top" aria-label="Balance by Garrett home"><img src="img/logo.svg" alt="Balance by Garrett, Custom Health and Wellness" width="746" height="190" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span hidden>Balance <small>by Garrett</small></span></a>
-    <nav class="nav-links" aria-label="Main"><a href="#ways">Train</a><a href="#app">App</a><a href="#workbook">Workbook</a><a href="#grow">Workshops</a><a href="#reviews-sec">Reviews</a><a href="#blog">Blog</a></nav>
+    <nav class="nav-links" aria-label="Main"><a href="#ways">Train</a><a href="#app">App</a><a href="#workbook">Workbook</a><a href="#grow">Workshops</a><a href="#reviews-sec">Reviews</a><a href="#wins">Wins</a><a href="#blog">Blog</a></nav>
     <a class="btn btn-gold" href="#start">Free consultation</a>
   </div>
   <nav class="wrap jump" aria-label="Jump to">
-    <a href="#ways">Train</a><a href="#app">App</a><a href="#workbook">Workbook</a><a href="#grow">Workshops</a><a href="#reviews-sec">Reviews</a><a href="#blog">Blog</a><a href="#about">About</a>
+    <a href="#ways">Train</a><a href="#app">App</a><a href="#workbook">Workbook</a><a href="#grow">Workshops</a><a href="#reviews-sec">Reviews</a><a href="#wins">Victory Wall</a><a href="#blog">Blog</a><a href="#about">About</a>
   </nav>
 </header>
 
@@ -452,6 +453,19 @@ footer a:hover{color:var(--navy)}
     </div>
   </section>
 
+  <section class="band wins" id="wins">
+    <div class="wrap">
+      <span class="eyebrow">Victory Wall</span>
+      <h2>Every win counts.</h2>
+      <p class="intro">Finish lines, summits and everyday wins from the Balance community, the same photos that cover the wall in our gym.</p>
+      <div class="vstrip" data-wall="strip" data-limit="12" aria-label="Recent victory photos from Balance members"></div>
+      <div class="rv-links">
+        <a class="more" href="/victories/">See the whole Victory Wall →</a>
+        <a class="more" href="/victories/#share">Share your victory →</a>
+      </div>
+    </div>
+  </section>
+
   <section class="band" id="blog">
     <div class="wrap">
       <span class="eyebrow">From the blog</span>
@@ -551,10 +565,11 @@ footer a:hover{color:var(--navy)}
 <footer>
   <div class="wrap">
     <span>Balance by Garrett · 4170 N Port Washington Rd, Glendale, WI · <a href="tel:+14144052855">(414) 405-2855</a> · <a href="mailto:gstangel@livebalancefit.com">gstangel@livebalancefit.com</a></span>
-    <span><a href="#shop">Shop</a> · <a href="#about">About</a> · <a href="#blog">Blog</a> · Bottomless Bucket returns in 2027</span>
+    <span><a href="#shop">Shop</a> · <a href="#about">About</a> · <a href="#blog">Blog</a> · <a href="/victories/">Victory Wall</a> · Bottomless Bucket returns in 2027</span>
   </div>
 </footer>
 <script src="js/links.js"></script>
 <script src="js/site.js"></script>
+<script src="js/wall.js"></script>
 </body>
 </html>
