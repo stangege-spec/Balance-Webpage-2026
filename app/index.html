@@ -5,10 +5,13 @@
 <title>Bare Min by Garrett</title>
 <link rel="canonical" href="https://balancebygarrett.coach/#app">
 <script>
-  // The QR code points here. Android phones go straight to Google Play;
-  // everyone else lands on the app section until the App Store link exists.
+  // The QR code points here. Android phones go straight to Google Play,
+  // iPhones and iPads to the App Store, everyone else to the app section.
   var play = "https://play.google.com/store/apps/details?id=com.livebalancefit.baremin";
-  location.replace(/android/i.test(navigator.userAgent) ? play : "/#app");
+  var apple = "https://apps.apple.com/us/app/bare-min-by-garrett/id6822074571";
+  var ua = navigator.userAgent;
+  var ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  location.replace(/android/i.test(ua) ? play : ios ? apple : "/#app");
 </script>
 <noscript><meta http-equiv="refresh" content="0; url=/#app"></noscript>
 </head>
