@@ -6,7 +6,7 @@ window.BBG_LINKS = {
   amazon: "https://www.amazon.com/dp/B0HQ1F7LD1",
 
   // Bare Min by Garrett app.
-  appStore: "",
+  appStore: "https://apps.apple.com/us/app/bare-min-by-garrett/id6822074571",
   googlePlay: "https://play.google.com/store/apps/details?id=com.livebalancefit.baremin",
 
   // Grow modules on Gumroad. Until a module has its own product link, its
