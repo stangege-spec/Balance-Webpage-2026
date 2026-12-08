@@ -2,6 +2,13 @@
   "note": "Posts published on balancebygarrett.coach itself. scripts/update_feeds.py merges these with the livebalancefit.com feed into data/blog.json.",
   "posts": [
     {
+      "title": "Why You Can’t Fail If You Don’t Quit: The Story Behind “Bare Minimum to Be Healthy”",
+      "link": "/blog/cant-fail-if-you-dont-quit/",
+      "date": "2026-12-07",
+      "image": "img/blog-cant-fail.jpg",
+      "summary": "77% of resolutions fade after one week. Garrett on 10 years of drafts, the minimum effective dose, and 7-day experiments you can keep, tweak or discard."
+    },
+    {
       "title": "What Are You Sacrificing?",
       "link": "/blog/what-are-you-sacrificing/",
       "date": "2026-11-23",
