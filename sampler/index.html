@@ -128,7 +128,7 @@ a{color:var(--gold-bright)}
 
   <form id="lead-form" novalidate>
     <h2 id="form-title">Get the free sampler</h2>
-    <p class="sub">Tell me where to send it and it's yours instantly.</p>
+    <p class="sub">Send Garrett your name and email and the sampler is yours instantly.</p>
 
     <div class="field">
       <label class="lbl" for="firstName">First name</label>
@@ -149,7 +149,8 @@ a{color:var(--gold-bright)}
     <div class="err-msg" id="err-consent" role="alert" style="margin-top:-14px;margin-bottom:12px"></div>
 
     <button type="submit" class="cta" id="submit-btn">Send me the free sampler</button>
-    <p class="fineprint">No spam. Your details stay with Balance by Garrett.</p>
+    <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+    <p class="fineprint">Your request goes straight to Garrett. No spam, and your details stay with Balance by Garrett.</p>
   </form>
 
   <div class="success" id="success">
@@ -183,7 +184,9 @@ a{color:var(--gold-bright)}
      • Formspree / ConvertKit / Mailchimp / your own API — a normal JSON endpoint.
    Left empty, the page runs in preview mode: it validates and reveals the download
    without sending anything. */
-const FORM_ENDPOINT = "";
+const FORM_ENDPOINT = "https://formsubmit.co/ajax/gstangel@livebalancefit.com";
+/* Where requests go if the form service can't be reached: an email to Garrett. */
+const GARRETT_EMAIL = "gstangel@livebalancefit.com";
 const STORE_KEY = "bbg_sampler_optin";
 
 const form = document.getElementById("lead-form");
@@ -228,6 +231,13 @@ form.addEventListener("submit", async function(e){
     submittedAt: new Date().toISOString()
   };
 
+  if(form._honey && form._honey.value){ showSuccess(firstName); return; } // bot trap
+
+  payload._subject = "Free sampler request: " + firstName;
+  payload._replyto = email;
+  payload._template = "table";
+  payload.name = firstName;
+
   btn.disabled = true; btn.textContent = "Sending…";
 
   if(FORM_ENDPOINT){
@@ -247,11 +257,14 @@ form.addEventListener("submit", async function(e){
           body: JSON.stringify(payload)
         });
         if(!res.ok) throw new Error("bad status " + res.status);
+        const data = await res.json().catch(function(){ return {}; });
+        if(data.success === false || data.success === "false") throw new Error(data.message || "not sent");
       }
     }catch(err){
-      btn.disabled = false; btn.textContent = "Send me the free sampler";
-      setErr("err-email","Something went wrong sending that. Please try again in a moment.");
-      return;
+      // The form service is unavailable: hand the request to the visitor's email app instead,
+      // so Garrett still gets the contact, and still give them the sampler.
+      const body = "Hi Garrett, please send me the free Bare Minimum sampler.\n\nName: " + firstName + "\nEmail: " + email + "\n\nI agree to receive the occasional practical health tip.";
+      window.location.href = "mailto:" + GARRETT_EMAIL + "?subject=" + encodeURIComponent("Free sampler request: " + firstName) + "&body=" + encodeURIComponent(body);
     }
   }
 
